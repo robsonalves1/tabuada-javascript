@@ -2,6 +2,15 @@
 
 Aplicação web simples que gera a tabuada de um número para as quatro operações básicas: adição, subtração, multiplicação e divisão. Feita com HTML e JavaScript puro, sem dependências.
 
+## 🚀 Deploy
+
+A aplicação está publicada na Vercel e pode ser acessada aqui:
+
+**🔗 [tabuada-javascript-pi.vercel.app](https://tabuada-javascript-pi.vercel.app/)**
+
+[![Deploy com Vercel](https://img.shields.io/badge/Vercel-Deploy-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://crud-javascript-tau.vercel.app/)
+
+
 ## Funcionalidades
 
 - Escolha de qualquer número inteiro não negativo
