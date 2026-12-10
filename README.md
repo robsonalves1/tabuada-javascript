@@ -2,7 +2,7 @@
 
 Aplicação web simples que gera a tabuada de um número para as quatro operações básicas: adição, subtração, multiplicação e divisão. Feita com HTML e JavaScript puro, sem dependências.
 
-## 🚀 Deploy
+## Deploy
 
 A aplicação está publicada na Vercel e pode ser acessada aqui:
 
