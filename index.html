@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="pt-BR">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabuada Completa</title>
+</head>
+<body>
+    <div>
+        <h1>Tabuada</h1>
+        <form id="number-form">
+            <label for="number-input">Número</label>
+            <input type="number" name="number-input" id="number-input">
+            <label for="operation-select">Selecione a operação</label>
+            <select name="operation-select" id="operation-select">
+                <option value="+">Adição</option>
+                <option value="-">Subtração</option>
+                <option value="*">Multiplicação</option>
+                <option value="/">Divisão</option>
+            </select>
+            <button type="submit" id="number-submit">Enviar</button>
+        </form>
+        <ul id="result-list"></ul>
+
+    </div>
+
+    <script src="tabuada.js"></script>
+</body>
+</html>
