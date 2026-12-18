@@ -89,11 +89,4 @@ O formulário (`<form id="number-form">`) dispara o evento `submit`, que é trat
 4. Um `switch` calcula o resultado conforme a operação escolhida.
 5. Cada linha é adicionada à lista `<ul id="result-list">` com `textContent`.
 
-## Possíveis melhorias
-
-- Permitir que o usuário escolha o intervalo da tabuada (por exemplo, de 1 a 20)
-- Exibir os símbolos `×` e `÷` na lista
-- Adicionar estilos com CSS
-- Adicionar testes para a lógica de cálculo
-
 *Projeto desenvolvido para fins educacionais.*
